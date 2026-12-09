@@ -8,7 +8,7 @@ I build data pipelines and deployments that are reliable, reproducible and autom
 - [CFD Benchmarking Suite](https://github.com/Gotrone/cfd-benchmark-suite) – master's thesis: reproducible benchmark for CFD flow prediction (lattice Boltzmann data generator, FastAPI leaderboard, CI, Docker). Reference data are simulated.
 - [Paris Metro Resilience](https://github.com/Gotrone/paris-metro-resilience) – graph analysis of passenger flows on the Paris metro with pandas and networkx; ranks the most critical inter-stations (team project).
 - [Data Battle 2024](https://github.com/Gotrone/data-battle-energy-matching) – NLP matching of industrial needs to energy-saving solutions with TF-IDF and spaCy (team project).
-- *In progress: an AWS data pipeline project (Glue, Athena, orchestration).*
+- [DVF Real Estate Pipeline on AWS](https://github.com/Gotrone/dvf-real-estate-pipeline-aws) – open-data pipeline on French property transactions (Hérault, 2024): S3, Glue and Athena, star schema built with dbt (28/28 tests), Terraform with remote state, Airflow DAG run locally, cost report and sample analysis.
 
 ### HPC & performance
 
